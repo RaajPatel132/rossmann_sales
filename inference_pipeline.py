@@ -106,4 +106,4 @@ if __name__ == "__main__":
     xgb_model, feature_list, mean_dict = run_training_pipeline()
     
     # --- Execute Result Generation (Uncomment to run) ---
-    generate_result_csv(xgb_model, feature_list, mean_dict)
+    # generate_result_csv(xgb_model, feature_list, mean_dict)
